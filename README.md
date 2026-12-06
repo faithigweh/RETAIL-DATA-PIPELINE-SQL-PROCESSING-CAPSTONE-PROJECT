@@ -1,4 +1,16 @@
 # RETAIL-DATA-PIPELINE-SQL-PROCESSING-CAPSTONE-PROJECT
+
+## SQL DATA ENGINEERING CAPSTONE PROJECT
+Retail Data Pipeline & SQL Processing
+Platform: PostgreSQL / pgAdmin
+
+## PROJECT SCENARIO
+You are working as a Junior Data Engineer for a retail company.
+The company has provided three raw CSV files:
+1. Project_Customers.csv
+2. Project_Products.csv
+3. Project_Orders.csv
+4. 
 ## Project Overview
 This project loaded retail customer, product and order data into a PostgreSQL database.  Google Colab was used to connect to the database through Python, SQLAlchemy and psycopg2, execute SQL queries and verify the results.
 Source CSV files: Customers.csv (150 records), Products_data (1).csv (20 records) and Orders_data.csv (6,000 records). A total of 6,170 records were imported.
